@@ -17,4 +17,4 @@ To perform Exploratory Data Analysis on retail sales data and discover meaningfu
 - Google Colab
 
 ## Project Status
-In Progress
+Project Status: Completed
